@@ -1,0 +1,11 @@
+{
+  "无限资金": "Unlimited Funds",
+  "本局所有玩家的购买、刷新与升级均不消耗资金。": "All players in this match get free buys, refreshes and upgrades.",
+  "无限部署": "Unlimited Deployment",
+  "本局所有玩家的部署数量与位置限制均取消。": "No deployment count or placement tile limits for anyone in this match.",
+  "部署数量已恢复上限：{0}已撤回整备区": "Deployment limit restored: {0} returned to the standby area.",
+  "盟约设置": "Bond Settings",
+  "无在场盟约": "No bonds on the field",
+  "可覆盖本局在场盟约的激活状态与层数，对房间内所有玩家生效。": "Override the activation and layer count of each bond on the field for everyone in this match.",
+  "重置": "Reset"
+}

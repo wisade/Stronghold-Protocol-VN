@@ -1,0 +1,27 @@
+# Cấu hình deploy miễn phí trên Render cho bản dịch tiếng Việt.
+# Render đọc file này khi bạn tạo Blueprint từ repo GitHub (New > Blueprint).
+# Free tier: 512 MB RAM, 0.1 CPU, ngủ sau 15 phút không có người, 750 giờ/tháng.
+services:
+  - type: web
+    name: stronghold-protocol-vn
+    runtime: node
+    plan: free
+    region: singapore
+    branch: main
+    # Tải ~270 MB art/audio từ các mirror công khai trong lúc build.
+    # Nếu một phần tải lỗi, vẫn deploy với art dự phòng thay vì làm hỏng build.
+    buildCommand: 'npm ci --omit=dev && (node tools/fetch-assets.mjs || echo "WARNING: asset fetch incomplete, using fallback art") && rm -rf .cache'
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      # Bỏ qua bước xác minh lại toàn bộ trận đấu để tiết kiệm CPU của gói free.
+      - key: SP_VERIFY
+        value: "off"
+      # Render đặt app sau reverse proxy; tin X-Forwarded-For để giới hạn theo IP hoạt động đúng.
+      - key: TRUST_PROXY
+        value: "1"
