@@ -25,7 +25,7 @@ Nếu chưa có GitHub CLI, làm thủ công:
    **không** thêm README/gitignore.
 2. Chạy:
    ```powershell
-   git remote add origin https://github.com/<TÊN-GITHUB>/Stronghold-Protocol-VN.git
+   git remote add origin https://github.com/wisade/Stronghold-Protocol-VN.git
    git push -u origin main
    ```
 
@@ -44,7 +44,7 @@ File `.gitignore` đã chặn `public/assets/`, `public/fonts/`, `node_modules/`
 Hoặc dùng link một chạm:
 
 ```text
-https://render.com/deploy?repo=https://github.com/<TÊN-GITHUB>/Stronghold-Protocol-VN
+https://render.com/deploy?repo=https://github.com/wisade/Stronghold-Protocol-VN
 ```
 
 Build lần đầu mất khoảng 5–10 phút vì phải tải ~270 MB art/audio. Khi xong,

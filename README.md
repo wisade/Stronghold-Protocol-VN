@@ -24,9 +24,15 @@ Bản tóm tắt tiếng Anh (English summary): [bên dưới](#english).
 | **Vòng xoay Hướng triển khai** | **Tác chiến** | **Đợt tấn công cuối cùng** |
 | ![Hướng](docs/img/facing-wheel.jpg) | ![Tác chiến](docs/img/combat.jpg) | ![Đợt tấn công cuối cùng](docs/img/final-assault.jpg) |
 
+## Chơi trực tuyến (miễn phí)
+
+**<https://stronghold-protocol-vn.onrender.com>**
+
+Server chạy trên gói Render Free: tự ngủ sau 15 phút không có người, lần đầu vào có thể chờ ~1 phút. Không cần cài đặt gì; tạo phòng rồi gửi link `?room=KEY` cho bạn bè. Muốn tự host bản của bạn, xem [hướng dẫn triển khai](docs/HUONG-DAN-TRIEN-KHAI.md).
+
 ## Mục lục
 
-- [Tuyên bố](#tuyên-bố) · [Giới thiệu](#giới-thiệu) · [Tổng quan tính năng](#tổng-quan-tính-năng)
+- [Tuyên bố](#tuyên-bố) · [Chơi trực tuyến](#chơi-trực-tuyến-miễn-phí) · [Giới thiệu](#giới-thiệu) · [Tổng quan tính năng](#tổng-quan-tính-năng)
 - [Bắt đầu nhanh](#bắt-đầu-nhanh): [Gói tích hợp](#cách-1-gói-tích-hợp-khuyên-dùng) · [Chạy từ mã nguồn](#cách-2-chạy-từ-mã-nguồn) · [Yêu cầu hệ thống](#yêu-cầu-hệ-thống) · [Cổng & Cấu hình](#cổng-và-cấu-hình) · [Chơi qua mạng LAN](#chơi-cùng-bạn-bè-mạng-lan)
 - [Phương thức kết nối](#phương-thức-kết-nối) · [Thao tác](#thao-tác) · [Tài liệu](#tài-liệu) · [Phát triển & Kiểm thử](#phát-triển-và-kiểm-thử) · [Cấu trúc dự án](#cấu-trúc-dự-án)
 - [Giấy phép](#giấy-phép) · [Lời cảm ơn & Nguồn dữ liệu](#lời-cảm-ơn-và-nguồn-dữ-liệu) · [Đóng góp](#đóng-góp)
